@@ -26,6 +26,7 @@ LogAgent文件保存在US3上，可以选择对应地域的地址进行下载。
 | 新加坡 | http://uls-logagent-sg.internal-sg-01.ufileos.com/logagent.tar.gz | http://uls-logagent-sg.sg.ufileos.com/logagent.tar.gz |
 | 德国（法兰克福） | http://uls-logagent-ge-fra.internal-ge-fra.ufileos.com/logagent.tar.gz | http://uls-logagent-ge-fra.ge-fra.ufileos.com/logagent.tar.gz |
 | 越南（胡志明） | http://uls-logagent-vn-sng.internal-vn-sng.ufileos.com/logagent.tar.gz | https://uls-logagent-vn-sng.vn-sng.ufileos.com/logagent.tar.gz |
+| 台湾（台北） | http://uls-logagent-tw-tp.internal-tw-tp.ufileos.com/logagent.tar.gz | https://uls-logagent-tw-tp.tw-tp.ufileos.com/logagent.tar.gz |
 
 使用如下命令安装：
 ```

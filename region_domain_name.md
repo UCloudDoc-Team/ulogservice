@@ -18,6 +18,7 @@
 | 新加坡 | sg |
 | 德国（法兰克福） | ge-fra |
 | 越南（胡志明） | vn-sng |
+| 台湾（台北） | tw-tp |
 
 ## 访问域名
 | 地域 | 内网域名 |
@@ -35,3 +36,4 @@
 | 新加坡 | internal.sg.cloud-logservice.com |
 | 德国（法兰克福） | internal.ge-fra.cloud-logservice.com |
 | 越南（胡志明）| internal.vn-sng.cloud-logservice.com |
+| 台湾（台北）| internal.tw-tp.cloud-logservice.com |
