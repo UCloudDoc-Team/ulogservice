@@ -19,6 +19,7 @@
 | 德国（法兰克福） | ge-fra |
 | 越南（胡志明） | vn-sng |
 | 台湾（台北） | tw-tp |
+| 泰国（曼谷）| th-bkk |
 
 ## 访问域名
 | 地域 | 内网域名 |
@@ -37,3 +38,4 @@
 | 德国（法兰克福） | internal.ge-fra.cloud-logservice.com |
 | 越南（胡志明）| internal.vn-sng.cloud-logservice.com |
 | 台湾（台北）| internal.tw-tp.cloud-logservice.com |
+| 泰国（曼谷）| internal.th-bkk.cloud-logservice.com |

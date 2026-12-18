@@ -17,7 +17,6 @@ SELECT 字段列表 | 聚合函数
 FROM 日志数据
 WHERE 筛选条件
 GROUP BY 分组字段
-HAVING 分组后筛选条件
 ORDER BY 排序字段 [ASC|DESC]
 LIMIT 限制条数
 ```
@@ -73,25 +72,6 @@ LIMIT 限制条数
   SELECT status, COUNT(*) as count
   WHERE status > 400
   GROUP BY status
-  ```
-
-## 分组后筛选
-
-使用 `HAVING` 子句对分组后的结果进行筛选，通常与 `GROUP BY` 配合使用，支持对聚合结果进行过滤。
-
-**示例**：
-- 筛选日志条数大于 100 的状态码：
-  ```sql
-  SELECT status, COUNT(*) as count
-  GROUP BY status
-  HAVING count > 100
-  ```
-
-- 筛选平均响应时间超过 500ms 的请求方法：
-  ```sql
-  SELECT method, AVG(response_time) as avg_time
-  GROUP BY method
-  HAVING avg_time > 500
   ```
 
 ---
